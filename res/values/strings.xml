@@ -906,4 +906,8 @@
     Example: "preconfigured clock 1, select to open with clock editor". [CHAR LIMIT=none]
     -->
     <string name="preset_clock_selection_template">preconfigured clock %1$d, select to open with clock editor </string>
+
+    <!-- Font apply system restart -->
+    <string name="restart_system_title">Restart System UI</string>
+    <string name="restart_system">A SystemUI restart is required to change the font. This may close background applications.</string>
 </resources>

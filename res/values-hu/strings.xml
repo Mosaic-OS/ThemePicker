@@ -240,4 +240,6 @@
     <string name="enabled_slider_state_description_template" msgid="110185389957126478">"%1$d, a tartomány %2$d és %3$d között van"</string>
     <string name="disabled_slider_state_description_template" msgid="660230299054431711">"letiltva, %1$d, a tartomány %2$d és %3$d között van"</string>
     <string name="preset_clock_selection_template" msgid="3291201448248534856">"%1$d. előre konfigurált óra, válassza ki az óraszerkesztővel való megnyitáshoz"</string>
+    <string name="restart_system_title">Rendszerfelület újraindítása</string>
+    <string name="restart_system">A betűtípus váltásához újra kell indítani a rendszerfelületet. A háttérben lévő alkalmazások bezárulhatnak.</string>
 </resources>
