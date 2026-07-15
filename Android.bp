@@ -97,7 +97,10 @@ java_defaults {
         "hilt_android",
     ],
 
-    required: ["android.software.theme_picker.xml"],
+    required: [
+        "android.software.theme_picker.xml",
+        "MosaicOSColors",
+    ],
 
     use_embedded_native_libs: true,
 
@@ -150,4 +153,14 @@ android_app {
         optimize: true,
         shrink_resources: true,
     },
+}
+
+android_app {
+    name: "MosaicOSColors",
+    manifest: "AndroidManifest-Stub.xml",
+    resource_dirs: ["res-stub"],
+
+    certificate: "platform",
+    product_specific: true,
+    sdk_version: "current",
 }
